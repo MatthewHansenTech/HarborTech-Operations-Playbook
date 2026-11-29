@@ -1,8 +1,7 @@
 # Week 12 The Forgotten Environment
 
 ## Environment Inventory
-Region
-<us-east-1>
+Region: us-east-1
 
 ### Resource A
 Name: ht-w12-review-MH
@@ -51,11 +50,11 @@ Without ownership, environment, and lifecycle information, administrators may ha
 | ResourceName | Must follow ht-w12-review- |
 
 ## Applied Tags
-Owner = MH
-Environment = Dev
-Purpose = AWS Course Review
-LifecycleOwner = MH
-ResourceName = ht-w12-review-MH
+* Owner = MH
+* Environment = Dev
+* Purpose = AWS Course Review
+* LifecycleOwner = MH
+* ResourceName = ht-w12-review-MH
 
 ## Cost Review
 ### Consumption Evidence
@@ -117,5 +116,5 @@ Repeating these tasks across 20 client accounts increases the risk of:
 * Inconsistent documentation
 
 ## Week 12 Operational Lesson
-
+The lesson from this is to always verify inventory resources before making any sudden changes. Apply governance tags that identify ownership, environment purpose, lifecycle responsibilities, and naming standards to make resources easier to locate. Always review running computing resources and persistent storage for ongoing cost exposures. When resource purpose or ownership is uncertain, investigate or escalate instead of blindly deleting or terminating resources. Use a reversible action approach whenever possible, collect evidence before acting, and especially verify the final state after any change and document it. 
 
