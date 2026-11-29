@@ -42,12 +42,13 @@ Without ownership, environment, and lifecycle information, administrators may ha
 * Determining when resources should be retained or removed
 
 ## Tagging Standard
-Tag | Standard
-Owner |	Responsible person's initials
-Environment	| Dev, Test, or Production
-Purpose | Business or learning purpose
-LifecycleOwner | Person responsible for retention or deletion
-ResourceName | Must follow ht-w12-review-
+| Tag | Standard |
+| :--- | :--- |
+| Owner | Responsible person's initials |
+| Environment | Dev, Test, or Production |
+| Purpose | Business or learning purpose |
+| LifecycleOwner | Person responsible for retention or deletion |
+| ResourceName | Must follow ht-w12-review- |
 
 ## Applied Tags
 Owner = MH
