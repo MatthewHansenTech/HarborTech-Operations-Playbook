@@ -65,7 +65,7 @@ Forecasted month-end cost:
 $0.24
 
 ## Trusted Advisor
-Trusted Advisor access was unavailable due to account restrictions.
+Trusted Advisor access was unavailable due to account restrictions: "400 AccessDeniedException: Access denied due to explicit deny on overlapping operations."
 
 ## Potential Consumption
 Running EC2 instance consumes compute resources.
