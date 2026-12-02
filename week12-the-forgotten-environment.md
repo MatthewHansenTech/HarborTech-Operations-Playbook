@@ -1,10 +1,10 @@
 # Week 12 The Forgotten Environment
 
 ## HarborTech Ticket Summary
+
 Ticket TKT-2026-0012:
+
 HarborTech was asked to review the AWS environment for Bright Path Services following a recent transition in cloud administrators that left no complete resource inventory. The objective was to establish what resources currently exist, identify governance gaps, evaluate ongoing cost exposure, and determine what safe, reversible actions could be taken without disrupting a legitimate workload.
-
-
 
 ## Environment Inventory
 Region: us-east-1
