@@ -6,6 +6,26 @@ Ticket TKT-2026-0012:
 
 HarborTech was asked to review the AWS environment for Bright Path Services following a recent transition in cloud administrators that left no complete resource inventory. The objective was to establish what resources currently exist, identify governance gaps, evaluate ongoing cost exposure, and determine what safe, reversible actions could be taken without disrupting a legitimate workload.
 
+## Client Impact
+Unknown ownership and missing governance information can increase operational risk. Administrators may be unable to determine resource purpose, lifecycle responsibility, or whether resources are still required. This can lead to unnecessary cloud spending and make troubleshooting more difficult.
+
+## AWS Services Involved
+
+Amazon EC2
+
+Amazon EBS
+
+AWS CloudShell
+
+AWS Resource Tagging
+
+AWS Cost Management
+
+AWS Identity and Access Management (permissions affecting Trusted Advisor access)
+
+## Virtualization Connection
+Amazon EC2 demonstrates server virtualization by allowing virtual machines to run on shared physical infrastructure. EBS provides virtualized storage that can be attached to instances independently of the underlying hardware. Cloud resources are delivered through software-defined infrastructure and managed cloud services.
+
 ## Environment Inventory
 Region: us-east-1
 
@@ -121,6 +141,20 @@ Repeating these tasks across 20 client accounts increases the risk of:
 * Configuration drift
 * Inconsistent documentation
 
+## Escalation Notes
+Development indicated the environment may be needed for a future client demonstration. Resource ownership and workload purpose remain uncertain. Additional review is required before any cost-reduction actions are implemented.
+
 ## Week 12 Operational Lesson
 The lesson from this is to always verify inventory resources before making any sudden changes. Apply governance tags that identify ownership, environment purpose, lifecycle responsibilities, and naming standards to make resources easier to locate. Always review running computing resources and persistent storage for ongoing cost exposures. When resource purpose or ownership is uncertain, investigate or escalate instead of blindly deleting or terminating resources. Use a reversible action approach whenever possible, collect evidence before acting, and especially verify the final state after any change and document it. 
+
+## Professional Vocabulary
+EC2: A virtual server service that allows users to run workloads in AWS.
+
+EBS: Persistent block storage that can be attached to EC2 instances.
+
+Governance Tag: Metadata applied to resources to identify ownership, environment, purpose, and lifecycle responsibility.
+
+Configuration Drift: A condition where resources become inconsistent over time because of manual changes.
+
+Change Control: A process that requires collecting evidence, assessing risk, implementing approved actions, and verifying results after the change.
 
