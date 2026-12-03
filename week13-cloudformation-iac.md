@@ -1,5 +1,5 @@
 # Week 13: Deploy It Again
-HarborTech Ticket Summary
+## HarborTech Ticket Summary
 
 Ticket TKT-2026-0013 involved investigating a failed CloudFormation deployment for Bright Path Services. The deployment evidence showed the stack failed during EC2 instance creation because the specified Amazon Machine Image (AMI) did not exist. After identifying the root cause, the assignment required completing the AWS Academy Module 11 CloudFormation lab, deploying infrastructure, introducing a controlled failure, and validating the correction process.
 
