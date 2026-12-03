@@ -8,14 +8,23 @@ Ticket TKT-2026-0013 involved investigating a failed CloudFormation deployment f
 A failed CloudFormation deployment prevents infrastructure from being created successfully. In this scenario, the web server was not deployed, and CloudFormation automatically rolled back the stack. Failure to identify deployment issues can delay service availability, increase troubleshooting time, and reduce deployment consistency across multiple client environments.
 
 ## AWS Services Involved
+
 AWS CloudFormation
+
 Amazon EC2
+
 Amazon S3
+
 Amazon VPC
+
 AWS Systems Manager Parameter Store
+
 Security Groups
+
 Route Tables
+
 Subnets
+
 Internet Gateway
 
 ## Virtualization Connection
