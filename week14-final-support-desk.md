@@ -143,6 +143,11 @@ Authority: In production, I would not modify infrastructure templates, replace E
 
 Escalation: The correction should be escalated to the authorized Cloud Operations or Infrastructure Engineering team for review and approval.
 
+## Cleanup
+Cleanup: After collecting the required evidence, I emptied
+the S3 bucket and deleted the CloudFormation stack.
+The stack reached DELETE_COMPLETE.
+
 ## Lessons Learned
 
 Week 14 demonstrated that a successful CloudFormation deployment does not guarantee that an application is functioning correctly. Comparing actual resource configurations against expected configurations helped identify the underlying defect. Correcting the infrastructure template and collecting before-and-after evidence demonstrated that both reported symptoms were resolved.
